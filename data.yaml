@@ -1,0 +1,17 @@
+train: C:/Users/HP/path/to/your/dataset/train/images
+val: C:/Users/HP/path/to/your/dataset/valid/images
+test: C:/Users/HP/path/to/your/dataset/test/images
+
+nc: 4
+names: ['typing', 'normal', 'cash', 'cashlifting']
+
+
+nc: 4
+names: ['typing', 'normal', 'cash', 'cashlifting']
+
+roboflow:
+  workspace: yoloproject-johwp
+  project: cashlifting-detection-kquzp
+  version: 1
+  license: Public Domain
+  url: https://universe.roboflow.com/yoloproject-johwp/cashlifting-detection-kquzp/dataset/1
